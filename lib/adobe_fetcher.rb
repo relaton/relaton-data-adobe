@@ -64,5 +64,7 @@ module AdobeFetcher
     autoload :TechNotes,        "adobe_fetcher/sources/tech_notes"
     autoload :PdfStandards,     "adobe_fetcher/sources/pdf_standards"
     autoload :NormRefs,         "adobe_fetcher/sources/norm_refs"
+    autoload :CharacterCollections,
+           "adobe_fetcher/sources/character_collections"
   end
 end

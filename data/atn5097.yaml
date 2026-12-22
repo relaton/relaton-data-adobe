@@ -1,0 +1,50 @@
+---
+id: ATN5097
+schema_version: v1.5.6
+type: standard
+title:
+- language: eng
+  content: Adobe-Japan2-0 Character Collection for CID-Keyed Fonts
+  type: main
+source:
+- type: website
+  content: https://raw.githubusercontent.com/adobe-type-tools/Adobe-Japan1/master/5097.Adobe-Japan2-0.pdf
+docidentifier:
+- content: Adobe TN 5097
+  type: ADOBE
+  primary: true
+docnumber: '5097'
+date:
+- type: published
+  from: '2003-05-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: Adobe Systems Incorporated
+    abbreviation:
+      content: Adobe
+language:
+- eng
+script:
+- Latn
+status:
+  stage:
+    content: in-force
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: Adobe Systems Incorporated
+      abbreviation:
+        content: Adobe
+ext:
+  doctype:
+    content: tech-note
+  flavor: adobe
+  urn: urn:adobe:tech-note:5097
+  webpage: https://github.com/adobe-type-tools/Adobe-Japan1/blob/master/5097.Adobe-Japan2-0.pdf
+  tech_note_number: '5097'
+  source_repo_path: 5097.Adobe-Japan2-0.pdf
