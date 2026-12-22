@@ -1,0 +1,50 @@
+---
+id: opentype-feature-file-specification-1.27
+schema_version: v1.5.6
+type: standard
+title:
+- language: eng
+  content: OpenType Feature File Specification
+  type: main
+source:
+- type: website
+  content: https://raw.githubusercontent.com/adobe-type-tools/afdko/develop/docs/OpenTypeFeatureFileSpecification.md
+docidentifier:
+- content: Adobe Publication opentype-feature-file-specification-1.27
+  type: ADOBE
+  primary: true
+docnumber: opentype-feature-file-specification
+date:
+- type: published
+  from: '2024-10-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: Adobe Systems Incorporated
+    abbreviation:
+      content: Adobe
+language:
+- eng
+script:
+- Latn
+status:
+  stage:
+    content: in-force
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: Adobe Systems Incorporated
+      abbreviation:
+        content: Adobe
+ext:
+  doctype:
+    content: publication
+  flavor: adobe
+  urn: urn:adobe:publication:opentype-feature-file-specification:v1.27
+  webpage: https://github.com/adobe-type-tools/afdko/blob/develop/docs/OpenTypeFeatureFileSpecification.md
+  source_repo_path: docs/OpenTypeFeatureFileSpecification.md
+  publication_slug: opentype-feature-file-specification

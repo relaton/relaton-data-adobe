@@ -1,0 +1,50 @@
+---
+id: pdf-library-release-notes-21.0.0
+schema_version: v1.5.6
+type: standard
+title:
+- language: eng
+  content: Adobe PDF Library SDK Release Notes
+  type: main
+source:
+- type: website
+  content: https://raw.githubusercontent.com/adobe/dc-acrobat-sdk-docs/master/docs/pdflsdk/ReadMe-PDFL-SDK-XXI-21.0.0.pdf
+docidentifier:
+- content: Adobe Publication pdf-library-release-notes-21.0.0
+  type: ADOBE
+  primary: true
+docnumber: pdf-library-release-notes
+date:
+- type: published
+  from: '2024-02-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: Adobe Systems Incorporated
+    abbreviation:
+      content: Adobe
+language:
+- eng
+script:
+- Latn
+status:
+  stage:
+    content: in-force
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: Adobe Systems Incorporated
+      abbreviation:
+        content: Adobe
+ext:
+  doctype:
+    content: publication
+  flavor: adobe
+  urn: urn:adobe:publication:pdf-library-release-notes:v21.0.0
+  webpage: https://github.com/adobe/dc-acrobat-sdk-docs/blob/master/docs/pdflsdk/ReadMe-PDFL-SDK-XXI-21.0.0.pdf
+  source_repo_path: docs/pdflsdk/ReadMe-PDFL-SDK-XXI-21.0.0.pdf
+  publication_slug: pdf-library-release-notes

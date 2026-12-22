@@ -1,20 +1,52 @@
 ---
 - :id: Adobe Publication acrobat-dc-font-policies
   :file: data/acrobat-dc-font-policies.yaml
+- :id: Adobe Publication adobe-arabic-1
+  :file: data/adobe-arabic-1.yaml
+- :id: Adobe Publication adobe-arabic-2
+  :file: data/adobe-arabic-2.yaml
+- :id: Adobe Publication adobe-arabic-3
+  :file: data/adobe-arabic-3.yaml
+- :id: Adobe Publication adobe-arabic-4
+  :file: data/adobe-arabic-4.yaml
+- :id: Adobe Publication adobe-arabic-5
+  :file: data/adobe-arabic-5.yaml
 - :id: Adobe Publication adobe-cns1-7
   :file: data/adobe-cns1-7.yaml
+- :id: Adobe Publication adobe-cyrillic-1
+  :file: data/adobe-cyrillic-1.yaml
+- :id: Adobe Publication adobe-cyrillic-2
+  :file: data/adobe-cyrillic-2.yaml
+- :id: Adobe Publication adobe-cyrillic-3
+  :file: data/adobe-cyrillic-3.yaml
 - :id: Adobe Publication adobe-gb1-5
   :file: data/adobe-gb1-5.yaml
 - :id: Adobe Publication adobe-gb1-6
   :file: data/adobe-gb1-6.yaml
 - :id: Adobe Publication adobe-glyph-list-for-new-fonts
   :file: data/adobe-glyph-list-for-new-fonts.yaml
+- :id: Adobe Publication adobe-glyph-list-specification-2.9
+  :file: data/adobe-glyph-list-specification-2.9.yaml
 - :id: Adobe Publication adobe-glyph-list
   :file: data/adobe-glyph-list.yaml
+- :id: Adobe Publication adobe-greek-1
+  :file: data/adobe-greek-1.yaml
+- :id: Adobe Publication adobe-greek-2
+  :file: data/adobe-greek-2.yaml
 - :id: Adobe Publication adobe-japan1-7
   :file: data/adobe-japan1-7.yaml
 - :id: Adobe Publication adobe-kr-9
   :file: data/adobe-kr-9.yaml
+- :id: Adobe Publication adobe-latin-1
+  :file: data/adobe-latin-1.yaml
+- :id: Adobe Publication adobe-latin-2
+  :file: data/adobe-latin-2.yaml
+- :id: Adobe Publication adobe-latin-3
+  :file: data/adobe-latin-3.yaml
+- :id: Adobe Publication adobe-latin-4
+  :file: data/adobe-latin-4.yaml
+- :id: Adobe Publication adobe-latin-5
+  :file: data/adobe-latin-5.yaml
 - :id: Adobe Publication adobe-manga1-0
   :file: data/adobe-manga1-0.yaml
 - :id: Adobe Publication adobe-supplement-iso32000-5
@@ -95,6 +127,36 @@
   :file: data/atn5901.yaml
 - :id: Adobe TN 5902
   :file: data/atn5902.yaml
+- :id: Adobe Publication cff2hintorder
+  :file: data/cff2hintorder.yaml
+- :id: Adobe Publication conditions
+  :file: data/conditions.yaml
+- :id: Adobe Publication condvalue-spec
+  :file: data/condvalue-spec.yaml
+- :id: Adobe Publication negation
+  :file: data/negation.yaml
+- :id: Adobe Publication newfeatvar-spec
+  :file: data/newfeatvar-spec.yaml
+- :id: Adobe Publication newfeatvar
+  :file: data/newfeatvar.yaml
+- :id: Adobe Publication opentype-feature-file-specification-1.27
+  :file: data/opentype-feature-file-specification-1.27.yaml
+- :id: Adobe Publication opting-out-of-header-checksums
+  :file: data/opting-out-of-header-checksums.yaml
+- :id: Adobe Publication pdf-library-overview-18.0.4
+  :file: data/pdf-library-overview-18.0.4.yaml
+- :id: Adobe Publication pdf-library-release-notes-21.0.0.7
+  :file: data/pdf-library-release-notes-21.0.0.7.yaml
+- :id: Adobe Publication pdf-library-release-notes-21.0.0
+  :file: data/pdf-library-release-notes-21.0.0.yaml
+- :id: Adobe Publication pdf-library-release-notes-25.0
+  :file: data/pdf-library-release-notes-25.0.yaml
+- :id: Adobe Publication pdf-library-sdk-datasheet
+  :file: data/pdf-library-sdk-datasheet.yaml
+- :id: Adobe Publication pdf-library-sdk-faq
+  :file: data/pdf-library-sdk-faq.yaml
+- :id: Adobe Publication pdf-library-sdk-read-me-18.0.4
+  :file: data/pdf-library-sdk-read-me-18.0.4.yaml
 - :id: Adobe Publication pdf-reference-1.0
   :file: data/pdf-reference-1.0.yaml
 - :id: Adobe Publication pdf-reference-1.1
@@ -115,9 +177,25 @@
   :file: data/pdf-signature-build-dictionary-1.4.yaml
 - :id: Adobe Publication postscript-language-reference-3.0
   :file: data/postscript-language-reference-3.0.yaml
+- :id: Adobe Publication repinstance-spec
+  :file: data/repinstance-spec.yaml
 - :id: Adobe Publication t1-spec
   :file: data/t1-spec.yaml
 - :id: Adobe Publication tiff-6.0
   :file: data/tiff-6.0.yaml
+- :id: Adobe Publication varchintguide
+  :file: data/varchintguide.yaml
+- :id: Adobe Publication vfdefault
+  :file: data/vfdefault.yaml
+- :id: Adobe Publication vsindex
+  :file: data/vsindex.yaml
+- :id: Adobe Publication vslength
+  :file: data/vslength.yaml
 - :id: Adobe Publication xfa-3.3
   :file: data/xfa-3.3.yaml
+- :id: Adobe Publication xmp-specification-part-1
+  :file: data/xmp-specification-part-1.yaml
+- :id: Adobe Publication xmp-specification-part-2
+  :file: data/xmp-specification-part-2.yaml
+- :id: Adobe Publication xmp-specification-part-3
+  :file: data/xmp-specification-part-3.yaml

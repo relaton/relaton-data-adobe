@@ -1,0 +1,50 @@
+---
+id: opting-out-of-header-checksums
+schema_version: v1.5.6
+type: standard
+title:
+- language: eng
+  content: Opting Out of Header Checksums
+  type: main
+source:
+- type: website
+  content: https://raw.githubusercontent.com/adobe-type-tools/opentype-spec-drafts/main/WG03_checksum_opt_out.pdf
+docidentifier:
+- content: Adobe Publication opting-out-of-header-checksums
+  type: ADOBE
+  primary: true
+docnumber: opting-out-of-header-checksums
+date:
+- type: published
+  from: 2024-01
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: Adobe Systems Incorporated
+    abbreviation:
+      content: Adobe
+language:
+- eng
+script:
+- Latn
+status:
+  stage:
+    content: in-force
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: Adobe Systems Incorporated
+      abbreviation:
+        content: Adobe
+ext:
+  doctype:
+    content: publication
+  flavor: adobe
+  urn: urn:adobe:publication:opting-out-of-header-checksums
+  webpage: https://github.com/adobe-type-tools/opentype-spec-drafts/blob/main/WG03_checksum_opt_out.pdf
+  source_repo_path: WG03_checksum_opt_out.pdf
+  publication_slug: opting-out-of-header-checksums

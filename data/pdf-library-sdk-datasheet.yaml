@@ -1,0 +1,39 @@
+---
+id: pdf-library-sdk-datasheet
+schema_version: v1.5.6
+type: standard
+title:
+- language: eng
+  content: Adobe PDF Library SDK Datasheet
+  type: main
+source:
+- type: website
+  content: https://raw.githubusercontent.com/adobe/dc-acrobat-sdk-docs/master/docs/pdflsdk/pdfldatasheet.pdf
+docidentifier:
+- content: Adobe Publication pdf-library-sdk-datasheet
+  type: ADOBE
+  primary: true
+docnumber: pdf-library-sdk-datasheet
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: Adobe Systems Incorporated
+    abbreviation:
+      content: Adobe
+language:
+- eng
+script:
+- Latn
+status:
+  stage:
+    content: in-force
+ext:
+  doctype:
+    content: publication
+  flavor: adobe
+  urn: urn:adobe:publication:pdf-library-sdk-datasheet
+  webpage: https://github.com/adobe/dc-acrobat-sdk-docs/blob/master/docs/pdflsdk/pdfldatasheet.pdf
+  source_repo_path: docs/pdflsdk/pdfldatasheet.pdf
+  publication_slug: pdf-library-sdk-datasheet

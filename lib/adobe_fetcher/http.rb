@@ -18,6 +18,15 @@ module AdobeFetcher
 
     class << self
       attr_accessor :backend
+
+      # GitHub's unauthenticated API quota is small and shared per IP;
+      # ride the caller's token when one is in the environment.
+      def auth_headers(uri)
+        token = ENV["GITHUB_TOKEN"]
+        return {} unless uri.host == "api.github.com" && token && !token.empty?
+
+        { "Authorization" => "Bearer #{token}" }
+      end
     end
 
     # Production adapter. Follows up to +redirects+ hops, raises on
@@ -55,7 +64,7 @@ module AdobeFetcher
       end
 
       def build_request(uri, headers)
-        Net::HTTP::Get.new(uri.request_uri, headers)
+        Net::HTTP::Get.new(uri.request_uri, AdobeFetcher::Http.auth_headers(uri).merge(headers))
       end
 
       def resolve_redirect(location, base)

@@ -66,5 +66,10 @@ module AdobeFetcher
     autoload :NormRefs,         "adobe_fetcher/sources/norm_refs"
     autoload :CharacterCollections,
            "adobe_fetcher/sources/character_collections"
+    autoload :CharacterSets,    "adobe_fetcher/sources/character_sets"
+    autoload :XmpSpecifications, "adobe_fetcher/sources/xmp_specifications"
+    autoload :FontSpecifications, "adobe_fetcher/sources/font_specifications"
+    autoload :OpenTypeProposals, "adobe_fetcher/sources/opentype_proposals"
+    autoload :PdfLibrarySdk,    "adobe_fetcher/sources/pdf_library_sdk"
   end
 end
