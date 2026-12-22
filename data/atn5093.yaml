@@ -1,0 +1,50 @@
+---
+id: ATN5093
+schema_version: v1.5.6
+type: standard
+title:
+- language: eng
+  content: The Adobe-Korea1-2 Character Collection
+  type: main
+source:
+- type: website
+  content: https://raw.githubusercontent.com/adobe-type-tools/Adobe-KR/master/5093.Adobe-Korea1-2.pdf
+docidentifier:
+- content: Adobe TN 5093
+  type: ADOBE
+  primary: true
+docnumber: '5093'
+date:
+- type: published
+  from: '2012-01-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: Adobe Systems Incorporated
+    abbreviation:
+      content: Adobe
+language:
+- eng
+script:
+- Latn
+status:
+  stage:
+    content: in-force
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: Adobe Systems Incorporated
+      abbreviation:
+        content: Adobe
+ext:
+  doctype:
+    content: tech-note
+  flavor: adobe
+  urn: urn:adobe:tech-note:5093
+  webpage: https://github.com/adobe-type-tools/Adobe-KR/blob/master/5093.Adobe-Korea1-2.pdf
+  tech_note_number: '5093'
+  source_repo_path: 5093.Adobe-Korea1-2.pdf

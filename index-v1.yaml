@@ -1,14 +1,22 @@
 ---
 - :id: Adobe Publication acrobat-dc-font-policies
   :file: data/acrobat-dc-font-policies.yaml
+- :id: Adobe Publication adobe-cns1-7
+  :file: data/adobe-cns1-7.yaml
 - :id: Adobe Publication adobe-gb1-5
   :file: data/adobe-gb1-5.yaml
+- :id: Adobe Publication adobe-gb1-6
+  :file: data/adobe-gb1-6.yaml
 - :id: Adobe Publication adobe-glyph-list-for-new-fonts
   :file: data/adobe-glyph-list-for-new-fonts.yaml
 - :id: Adobe Publication adobe-glyph-list
   :file: data/adobe-glyph-list.yaml
 - :id: Adobe Publication adobe-japan1-7
   :file: data/adobe-japan1-7.yaml
+- :id: Adobe Publication adobe-kr-9
+  :file: data/adobe-kr-9.yaml
+- :id: Adobe Publication adobe-manga1-0
+  :file: data/adobe-manga1-0.yaml
 - :id: Adobe Publication adobe-supplement-iso32000-5
   :file: data/adobe-supplement-iso32000-5.yaml
 - :id: Adobe TN 0091
@@ -29,6 +37,8 @@
   :file: data/atn5014.yaml
 - :id: Adobe TN 5015
   :file: data/atn5015.yaml
+- :id: Adobe TN 5031
+  :file: data/atn5031.yaml
 - :id: Adobe TN 5040
   :file: data/atn5040.yaml
 - :id: Adobe TN 5044
@@ -47,10 +57,14 @@
   :file: data/atn5091.yaml
 - :id: Adobe TN 5092
   :file: data/atn5092.yaml
+- :id: Adobe TN 5093
+  :file: data/atn5093.yaml
 - :id: Adobe TN 5094
   :file: data/atn5094.yaml
 - :id: Adobe TN 5096
   :file: data/atn5096.yaml
+- :id: Adobe TN 5097
+  :file: data/atn5097.yaml
 - :id: Adobe TN 5099
   :file: data/atn5099.yaml
 - :id: Adobe TN 5116

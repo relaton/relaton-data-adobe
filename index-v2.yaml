@@ -5,9 +5,19 @@
   :file: data/acrobat-dc-font-policies.yaml
 - :id:
     _type: pubid:adobe:publication
+    slug: adobe-cns1
+    version: '7'
+  :file: data/adobe-cns1-7.yaml
+- :id:
+    _type: pubid:adobe:publication
     slug: adobe-gb1
     version: '5'
   :file: data/adobe-gb1-5.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: adobe-gb1
+    version: '6'
+  :file: data/adobe-gb1-6.yaml
 - :id:
     _type: pubid:adobe:publication
     slug: adobe-glyph-list-for-new-fonts
@@ -21,6 +31,16 @@
     slug: adobe-japan1
     version: '7'
   :file: data/adobe-japan1-7.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: adobe-kr
+    version: '9'
+  :file: data/adobe-kr-9.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: adobe-manga1
+    version: '0'
+  :file: data/adobe-manga1-0.yaml
 - :id:
     _type: pubid:adobe:publication
     slug: adobe-supplement-iso32000
@@ -128,6 +148,10 @@
   :file: data/atn5015.yaml
 - :id:
     _type: pubid:adobe:tech-note
+    number: '5031'
+  :file: data/atn5031.yaml
+- :id:
+    _type: pubid:adobe:tech-note
     number: '5040'
   :file: data/atn5040.yaml
 - :id:
@@ -164,12 +188,20 @@
   :file: data/atn5092.yaml
 - :id:
     _type: pubid:adobe:tech-note
+    number: '5093'
+  :file: data/atn5093.yaml
+- :id:
+    _type: pubid:adobe:tech-note
     number: '5094'
   :file: data/atn5094.yaml
 - :id:
     _type: pubid:adobe:tech-note
     number: '5096'
   :file: data/atn5096.yaml
+- :id:
+    _type: pubid:adobe:tech-note
+    number: '5097'
+  :file: data/atn5097.yaml
 - :id:
     _type: pubid:adobe:tech-note
     number: '5099'

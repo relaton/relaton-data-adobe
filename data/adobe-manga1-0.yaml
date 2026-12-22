@@ -1,0 +1,39 @@
+---
+id: adobe-manga1-0
+schema_version: v1.5.6
+type: standard
+title:
+- language: eng
+  content: Adobe-Manga1-0 Character Collection for CID-Keyed Fonts
+  type: main
+source:
+- type: website
+  content: https://raw.githubusercontent.com/adobe-type-tools/Adobe-Manga1/main/Adobe-Manga1-0.pdf
+docidentifier:
+- content: Adobe Publication adobe-manga1-0
+  type: ADOBE
+  primary: true
+docnumber: adobe-manga1
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: Adobe Systems Incorporated
+    abbreviation:
+      content: Adobe
+language:
+- eng
+script:
+- Latn
+status:
+  stage:
+    content: in-force
+ext:
+  doctype:
+    content: publication
+  flavor: adobe
+  urn: urn:adobe:publication:adobe-manga1:v0
+  webpage: https://github.com/adobe-type-tools/Adobe-Manga1/blob/main/Adobe-Manga1-0.pdf
+  source_repo_path: Adobe-Manga1-0.pdf
+  publication_slug: adobe-manga1

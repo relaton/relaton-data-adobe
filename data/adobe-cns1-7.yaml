@@ -1,0 +1,39 @@
+---
+id: adobe-cns1-7
+schema_version: v1.5.6
+type: standard
+title:
+- language: eng
+  content: Adobe-CNS1-7 Character Collection for CID-Keyed Fonts
+  type: main
+source:
+- type: website
+  content: https://raw.githubusercontent.com/adobe-type-tools/Adobe-CNS1/master/Adobe-CNS1-7.pdf
+docidentifier:
+- content: Adobe Publication adobe-cns1-7
+  type: ADOBE
+  primary: true
+docnumber: adobe-cns1
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: Adobe Systems Incorporated
+    abbreviation:
+      content: Adobe
+language:
+- eng
+script:
+- Latn
+status:
+  stage:
+    content: in-force
+ext:
+  doctype:
+    content: publication
+  flavor: adobe
+  urn: urn:adobe:publication:adobe-cns1:v7
+  webpage: https://github.com/adobe-type-tools/Adobe-CNS1/blob/master/Adobe-CNS1-7.pdf
+  source_repo_path: Adobe-CNS1-7.pdf
+  publication_slug: adobe-cns1

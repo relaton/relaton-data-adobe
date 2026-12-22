@@ -1,0 +1,39 @@
+---
+id: adobe-kr-9
+schema_version: v1.5.6
+type: standard
+title:
+- language: eng
+  content: Adobe-KR-9 Character Collection for CID-Keyed Fonts
+  type: main
+source:
+- type: website
+  content: https://raw.githubusercontent.com/adobe-type-tools/Adobe-KR/master/Adobe-KR-9.pdf
+docidentifier:
+- content: Adobe Publication adobe-kr-9
+  type: ADOBE
+  primary: true
+docnumber: adobe-kr
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: Adobe Systems Incorporated
+    abbreviation:
+      content: Adobe
+language:
+- eng
+script:
+- Latn
+status:
+  stage:
+    content: in-force
+ext:
+  doctype:
+    content: publication
+  flavor: adobe
+  urn: urn:adobe:publication:adobe-kr:v9
+  webpage: https://github.com/adobe-type-tools/Adobe-KR/blob/master/Adobe-KR-9.pdf
+  source_repo_path: Adobe-KR-9.pdf
+  publication_slug: adobe-kr

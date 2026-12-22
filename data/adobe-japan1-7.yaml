@@ -8,7 +8,7 @@ title:
   type: main
 source:
 - type: website
-  content: https://github.com/adobe-type-tools/cmap-resources/raw/main/other-cmaps/adobe-japan1-7.cmap
+  content: https://raw.githubusercontent.com/adobe-type-tools/Adobe-Japan1/master/Adobe-Japan1-7.pdf
 docidentifier:
 - content: Adobe Publication adobe-japan1-7
   type: ADOBE
@@ -34,5 +34,6 @@ ext:
     content: publication
   flavor: adobe
   urn: urn:adobe:publication:adobe-japan1:v7
-  webpage: https://github.com/adobe-type-tools/cmap-resources/raw/main/other-cmaps/adobe-japan1-7.cmap
+  webpage: https://github.com/adobe-type-tools/Adobe-Japan1/blob/master/Adobe-Japan1-7.pdf
+  source_repo_path: Adobe-Japan1-7.pdf
   publication_slug: adobe-japan1
