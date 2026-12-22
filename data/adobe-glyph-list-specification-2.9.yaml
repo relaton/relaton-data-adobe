@@ -1,0 +1,50 @@
+---
+id: adobe-glyph-list-specification-2.9
+schema_version: v1.5.6
+type: standard
+title:
+- language: eng
+  content: Adobe Glyph List Specification
+  type: main
+source:
+- type: website
+  content: https://raw.githubusercontent.com/adobe-type-tools/agl-specification/master/README.md
+docidentifier:
+- content: Adobe Publication adobe-glyph-list-specification-2.9
+  type: ADOBE
+  primary: true
+docnumber: adobe-glyph-list-specification
+date:
+- type: published
+  from: '2019-08-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: Adobe Systems Incorporated
+    abbreviation:
+      content: Adobe
+language:
+- eng
+script:
+- Latn
+status:
+  stage:
+    content: in-force
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: Adobe Systems Incorporated
+      abbreviation:
+        content: Adobe
+ext:
+  doctype:
+    content: publication
+  flavor: adobe
+  urn: urn:adobe:publication:adobe-glyph-list-specification:v2.9
+  webpage: https://github.com/adobe-type-tools/agl-specification/blob/master/README.md
+  source_repo_path: README.md
+  publication_slug: adobe-glyph-list-specification

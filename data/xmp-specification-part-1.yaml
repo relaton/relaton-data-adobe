@@ -1,0 +1,50 @@
+---
+id: xmp-specification-part-1
+schema_version: v1.5.6
+type: standard
+title:
+- language: eng
+  content: 'XMP Specification Part 1: Data Model, Serialization, and Core Properties'
+  type: main
+source:
+- type: website
+  content: https://raw.githubusercontent.com/adobe/xmp-docs/master/XMPSpecifications/XMPSpecificationPart1.pdf
+docidentifier:
+- content: Adobe Publication xmp-specification-part-1
+  type: ADOBE
+  primary: true
+docnumber: xmp-specification-part
+date:
+- type: published
+  from: 2012-04
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: Adobe Systems Incorporated
+    abbreviation:
+      content: Adobe
+language:
+- eng
+script:
+- Latn
+status:
+  stage:
+    content: in-force
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: Adobe Systems Incorporated
+      abbreviation:
+        content: Adobe
+ext:
+  doctype:
+    content: publication
+  flavor: adobe
+  urn: urn:adobe:publication:xmp-specification-part:v1
+  webpage: https://github.com/adobe/xmp-docs/blob/master/XMPSpecifications/XMPSpecificationPart1.pdf
+  source_repo_path: XMPSpecifications/XMPSpecificationPart1.pdf
+  publication_slug: xmp-specification-part

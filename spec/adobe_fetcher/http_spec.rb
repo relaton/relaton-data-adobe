@@ -23,6 +23,30 @@ RSpec.describe AdobeFetcher::Http do
     end
   end
 
+  describe "::auth_headers" do
+    around do |example|
+      saved = ENV["GITHUB_TOKEN"]
+      ENV["GITHUB_TOKEN"] = token
+      example.run
+      ENV["GITHUB_TOKEN"] = saved
+    end
+
+    let(:token) { "ghp_test" }
+
+    it "authorizes an api.github.com request with the environment token" do
+      uri = URI("https://api.github.com/repos/adobe/xmp-docs")
+
+      expect(described_class.auth_headers(uri))
+        .to eq("Authorization" => "Bearer ghp_test")
+    end
+
+    it "leaves other hosts unauthenticated" do
+      uri = URI("https://raw.githubusercontent.com/adobe/xmp-docs/master/README.md")
+
+      expect(described_class.auth_headers(uri)).to eq({})
+    end
+  end
+
   describe "::NetHttp" do
     it "is the default backend" do
       expect(described_class.backend).to be_a(described_class::NetHttp)

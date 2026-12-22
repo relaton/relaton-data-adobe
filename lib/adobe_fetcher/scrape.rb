@@ -22,7 +22,9 @@ module AdobeFetcher
       sources = build_sources(options[:source], clone: options[:clone_dir])
       if sources.empty?
         say "No sources selected. Available: tech-notes, pdf-standards, " \
-            "norm-refs, character-collections", :red
+            "norm-refs, character-collections, character-sets, " \
+            "xmp-specifications, font-specifications, opentype-proposals, " \
+            "pdf-library-sdk", :red
         exit 1
       end
 
@@ -66,6 +68,11 @@ module AdobeFetcher
         "pdf-standards" => AdobeFetcher::Sources::PdfStandards.new,
         "norm-refs" => AdobeFetcher::Sources::NormRefs.new,
         "character-collections" => AdobeFetcher::Sources::CharacterCollections.new,
+        "character-sets" => AdobeFetcher::Sources::CharacterSets.new,
+        "xmp-specifications" => AdobeFetcher::Sources::XmpSpecifications.new,
+        "font-specifications" => AdobeFetcher::Sources::FontSpecifications.new,
+        "opentype-proposals" => AdobeFetcher::Sources::OpenTypeProposals.new,
+        "pdf-library-sdk" => AdobeFetcher::Sources::PdfLibrarySdk.new,
       }
     end
   end

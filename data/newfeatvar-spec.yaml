@@ -1,0 +1,50 @@
+---
+id: newfeatvar-spec
+schema_version: v1.5.6
+type: standard
+title:
+- language: eng
+  content: 'Feature Variations: New LookupVariation Mechanism'
+  type: main
+source:
+- type: website
+  content: https://raw.githubusercontent.com/adobe-type-tools/opentype-spec-drafts/main/newfeatvar_spec.pdf
+docidentifier:
+- content: Adobe Publication newfeatvar-spec
+  type: ADOBE
+  primary: true
+docnumber: newfeatvar-spec
+date:
+- type: published
+  from: 2024-04
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: Adobe Systems Incorporated
+    abbreviation:
+      content: Adobe
+language:
+- eng
+script:
+- Latn
+status:
+  stage:
+    content: in-force
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: Adobe Systems Incorporated
+      abbreviation:
+        content: Adobe
+ext:
+  doctype:
+    content: publication
+  flavor: adobe
+  urn: urn:adobe:publication:newfeatvar-spec
+  webpage: https://github.com/adobe-type-tools/opentype-spec-drafts/blob/main/newfeatvar_spec.pdf
+  source_repo_path: newfeatvar_spec.pdf
+  publication_slug: newfeatvar-spec

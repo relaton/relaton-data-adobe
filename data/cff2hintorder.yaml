@@ -1,0 +1,50 @@
+---
+id: cff2hintorder
+schema_version: v1.5.6
+type: standard
+title:
+- language: eng
+  content: Ordering and overlap between variable CFF2 stem hints
+  type: main
+source:
+- type: website
+  content: https://raw.githubusercontent.com/adobe-type-tools/opentype-spec-drafts/main/cff2hintorder.pdf
+docidentifier:
+- content: Adobe Publication cff2hintorder
+  type: ADOBE
+  primary: true
+docnumber: cff2hintorder
+date:
+- type: published
+  from: '2024-02-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: Adobe Systems Incorporated
+    abbreviation:
+      content: Adobe
+language:
+- eng
+script:
+- Latn
+status:
+  stage:
+    content: in-force
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: Adobe Systems Incorporated
+      abbreviation:
+        content: Adobe
+ext:
+  doctype:
+    content: publication
+  flavor: adobe
+  urn: urn:adobe:publication:cff2hintorder
+  webpage: https://github.com/adobe-type-tools/opentype-spec-drafts/blob/main/cff2hintorder.pdf
+  source_repo_path: cff2hintorder.pdf
+  publication_slug: cff2hintorder

@@ -1,13 +1,54 @@
 ---
 - :id:
     _type: pubid:adobe:publication
-    slug: acrobat-dc-font-policies
-  :file: data/acrobat-dc-font-policies.yaml
+    slug: adobe-manga1
+    version: '0'
+  :file: data/adobe-manga1-0.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: adobe-arabic
+    version: '1'
+  :file: data/adobe-arabic-1.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: adobe-arabic
+    version: '2'
+  :file: data/adobe-arabic-2.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: adobe-arabic
+    version: '3'
+  :file: data/adobe-arabic-3.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: adobe-arabic
+    version: '4'
+  :file: data/adobe-arabic-4.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: adobe-arabic
+    version: '5'
+  :file: data/adobe-arabic-5.yaml
 - :id:
     _type: pubid:adobe:publication
     slug: adobe-cns1
     version: '7'
   :file: data/adobe-cns1-7.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: adobe-cyrillic
+    version: '1'
+  :file: data/adobe-cyrillic-1.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: adobe-cyrillic
+    version: '2'
+  :file: data/adobe-cyrillic-2.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: adobe-cyrillic
+    version: '3'
+  :file: data/adobe-cyrillic-3.yaml
 - :id:
     _type: pubid:adobe:publication
     slug: adobe-gb1
@@ -24,8 +65,23 @@
   :file: data/adobe-glyph-list-for-new-fonts.yaml
 - :id:
     _type: pubid:adobe:publication
+    slug: adobe-glyph-list-specification
+    version: '2.9'
+  :file: data/adobe-glyph-list-specification-2.9.yaml
+- :id:
+    _type: pubid:adobe:publication
     slug: adobe-glyph-list
   :file: data/adobe-glyph-list.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: adobe-greek
+    version: '1'
+  :file: data/adobe-greek-1.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: adobe-greek
+    version: '2'
+  :file: data/adobe-greek-2.yaml
 - :id:
     _type: pubid:adobe:publication
     slug: adobe-japan1
@@ -38,14 +94,104 @@
   :file: data/adobe-kr-9.yaml
 - :id:
     _type: pubid:adobe:publication
-    slug: adobe-manga1
-    version: '0'
-  :file: data/adobe-manga1-0.yaml
+    slug: adobe-latin
+    version: '1'
+  :file: data/adobe-latin-1.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: adobe-latin
+    version: '2'
+  :file: data/adobe-latin-2.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: adobe-latin
+    version: '3'
+  :file: data/adobe-latin-3.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: adobe-latin
+    version: '4'
+  :file: data/adobe-latin-4.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: adobe-latin
+    version: '5'
+  :file: data/adobe-latin-5.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: acrobat-dc-font-policies
+  :file: data/acrobat-dc-font-policies.yaml
 - :id:
     _type: pubid:adobe:publication
     slug: adobe-supplement-iso32000
     version: '5'
   :file: data/adobe-supplement-iso32000-5.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: cff2hintorder
+  :file: data/cff2hintorder.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: conditions
+  :file: data/conditions.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: condvalue-spec
+  :file: data/condvalue-spec.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: negation
+  :file: data/negation.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: newfeatvar-spec
+  :file: data/newfeatvar-spec.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: newfeatvar
+  :file: data/newfeatvar.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: opentype-feature-file-specification
+    version: '1.27'
+  :file: data/opentype-feature-file-specification-1.27.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: opting-out-of-header-checksums
+  :file: data/opting-out-of-header-checksums.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: pdf-library-overview
+    version: 18.0.4
+  :file: data/pdf-library-overview-18.0.4.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: pdf-library-release-notes
+    version: 21.0.0.7
+  :file: data/pdf-library-release-notes-21.0.0.7.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: pdf-library-release-notes
+    version: 21.0.0
+  :file: data/pdf-library-release-notes-21.0.0.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: pdf-library-release-notes
+    version: '25.0'
+  :file: data/pdf-library-release-notes-25.0.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: pdf-library-sdk-datasheet
+  :file: data/pdf-library-sdk-datasheet.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: pdf-library-sdk-faq
+  :file: data/pdf-library-sdk-faq.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: pdf-library-sdk-read-me
+    version: 18.0.4
+  :file: data/pdf-library-sdk-read-me-18.0.4.yaml
 - :id:
     _type: pubid:adobe:publication
     slug: pdf-reference
@@ -98,6 +244,10 @@
   :file: data/postscript-language-reference-3.0.yaml
 - :id:
     _type: pubid:adobe:publication
+    slug: repinstance-spec
+  :file: data/repinstance-spec.yaml
+- :id:
+    _type: pubid:adobe:publication
     slug: t1-spec
   :file: data/t1-spec.yaml
 - :id:
@@ -107,9 +257,40 @@
   :file: data/tiff-6.0.yaml
 - :id:
     _type: pubid:adobe:publication
+    slug: varchintguide
+  :file: data/varchintguide.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: vfdefault
+  :file: data/vfdefault.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: vsindex
+  :file: data/vsindex.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: vslength
+  :file: data/vslength.yaml
+- :id:
+    _type: pubid:adobe:publication
     slug: xfa
     version: '3.3'
   :file: data/xfa-3.3.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: xmp-specification-part
+    version: '1'
+  :file: data/xmp-specification-part-1.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: xmp-specification-part
+    version: '2'
+  :file: data/xmp-specification-part-2.yaml
+- :id:
+    _type: pubid:adobe:publication
+    slug: xmp-specification-part
+    version: '3'
+  :file: data/xmp-specification-part-3.yaml
 - :id:
     _type: pubid:adobe:tech-note
     number: '0091'
