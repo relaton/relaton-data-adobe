@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-adobe",
   "workflow": "Crawler",
-  "run_id": "51158637386",
+  "run_id": "51732263385",
   "run_attempt": "1",
-  "source_revision": "85204305a2455aeebb98242b0bd1428c7c739769",
-  "crawler": "bundle exec ruby crawler.rb",
-  "crawled_at": "2026-12-22T20:13:43Z"
+  "source_revision": "1b249bfda65f2f80b6a3f077607cd4494d164cc1",
+  "crawler": "bundle exec relaton-fetch adobe",
+  "crawled_at": "2026-12-25T05:32:41Z"
 }
