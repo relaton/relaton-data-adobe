@@ -4,7 +4,7 @@ schema_version: v1.5.6
 type: standard
 title:
 - language: eng
-  content: Design MM Fonts
+  content: "Design MM Fonts"
   type: main
 source:
 - type: website
