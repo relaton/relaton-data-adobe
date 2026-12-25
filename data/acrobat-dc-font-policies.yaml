@@ -4,7 +4,7 @@ schema_version: v1.5.6
 type: standard
 title:
 - language: eng
-  content: "AcrobatDC FontPolicies"
+  content: Acrobat-Dc-Font-Policies
   type: main
 source:
 - type: website
@@ -14,9 +14,6 @@ docidentifier:
   type: ADOBE
   primary: true
 docnumber: acrobat-dc-font-policies
-date:
-- type: published
-  from: '2015-05-01'
 contributor:
 - role:
   - type: publisher
@@ -25,8 +22,6 @@ contributor:
     - content: Adobe Systems Incorporated
     abbreviation:
       content: Adobe
-version:
-- content: '2015-05-01'
 language:
 - eng
 script:
@@ -34,14 +29,6 @@ script:
 status:
   stage:
     content: in-force
-copyright:
-- from: '2015'
-  owner:
-  - organization:
-      name:
-      - content: Adobe Systems Incorporated
-      abbreviation:
-        content: Adobe
 ext:
   doctype:
     content: publication
