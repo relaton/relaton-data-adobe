@@ -1,0 +1,66 @@
+{
+  "counts": {
+    "records_seen": 101,
+    "records_enumerated": 101,
+    "records_skipped": 79,
+    "records_fetched": 22,
+    "records_unchanged": 0,
+    "records_written": 22,
+    "records_failed": 0,
+    "records_unindexed": 0,
+    "records_pruned": 0,
+    "prune_refused": 0,
+    "collisions": 0,
+    "sources_fetched": 0,
+    "files_written": 0
+  },
+  "timings": {},
+  "upstream_errors": {},
+  "lists": {
+    "failed": [],
+    "unindexed": [],
+    "pruned": [],
+    "collisions": []
+  },
+  "lists_truncated": [],
+  "started_at": "2026-12-26T18:38:55+00:00",
+  "finished_at": "2026-12-26T18:39:44+00:00",
+  "duration_seconds": 49.098,
+  "version": 1,
+  "dataset": "adobe",
+  "repository": "relaton/relaton-data-adobe",
+  "run_id": "51991054776",
+  "source_revision": "75e001ffafe01b403a5297927e3f96351c23f8f1",
+  "options": {
+    "output": ".",
+    "limit": null,
+    "resume": false,
+    "skip_existing": false,
+    "force": false,
+    "prune": false,
+    "workers": 4,
+    "delay": 0.5,
+    "rows_file": null,
+    "since": null,
+    "index_name": null,
+    "no_index": false,
+    "dry_run": false,
+    "extra": {
+      "pdfs": true
+    },
+    "positionals": []
+  },
+  "http": {
+    "requests": 96,
+    "retries": 0,
+    "throttled": 0
+  },
+  "pacing": {
+    "gap": 0.5,
+    "requests": 96,
+    "slept": 51.094,
+    "throttle_rounds": 0,
+    "throttled": 0,
+    "gave_up": false
+  }
+}
