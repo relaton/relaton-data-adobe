@@ -2,10 +2,10 @@
   "counts": {
     "records_seen": 101,
     "records_enumerated": 101,
-    "records_skipped": 79,
-    "records_fetched": 22,
+    "records_skipped": 99,
+    "records_fetched": 2,
     "records_unchanged": 0,
-    "records_written": 22,
+    "records_written": 2,
     "records_failed": 0,
     "records_unindexed": 0,
     "records_pruned": 0,
@@ -23,14 +23,14 @@
     "collisions": []
   },
   "lists_truncated": [],
-  "started_at": "2026-12-26T18:38:55+00:00",
-  "finished_at": "2026-12-26T18:39:44+00:00",
-  "duration_seconds": 49.098,
+  "started_at": "2026-12-27T18:43:17+00:00",
+  "finished_at": "2026-12-27T18:44:07+00:00",
+  "duration_seconds": 50.048,
   "version": 1,
   "dataset": "adobe",
   "repository": "relaton/relaton-data-adobe",
-  "run_id": "51991054776",
-  "source_revision": "75e001ffafe01b403a5297927e3f96351c23f8f1",
+  "run_id": "52154192636",
+  "source_revision": "4f76f4667749d32259f2650ad733d1053c7d0ee8",
   "options": {
     "output": ".",
     "limit": null,
@@ -58,7 +58,7 @@
   "pacing": {
     "gap": 0.5,
     "requests": 96,
-    "slept": 51.094,
+    "slept": 48.42,
     "throttle_rounds": 0,
     "throttled": 0,
     "gave_up": false
