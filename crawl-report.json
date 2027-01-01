@@ -23,14 +23,14 @@
     "collisions": []
   },
   "lists_truncated": [],
-  "started_at": "2026-12-31T20:48:06+00:00",
-  "finished_at": "2026-12-31T20:48:55+00:00",
-  "duration_seconds": 48.892,
+  "started_at": "2027-01-01T21:10:05+00:00",
+  "finished_at": "2027-01-01T21:10:54+00:00",
+  "duration_seconds": 49.035,
   "version": 1,
   "dataset": "adobe",
   "repository": "relaton/relaton-data-adobe",
-  "run_id": "53035828795",
-  "source_revision": "847f3b075cee088daa2e39104985f7fb353f6edf",
+  "run_id": "53200004363",
+  "source_revision": "1b3d9bdf10679ff6e41a012680bfc44a62167fb5",
   "options": {
     "output": ".",
     "limit": null,
@@ -58,7 +58,7 @@
   "pacing": {
     "gap": 0.5,
     "requests": 96,
-    "slept": 51.012,
+    "slept": 51.042,
     "throttle_rounds": 0,
     "throttled": 0,
     "gave_up": false
